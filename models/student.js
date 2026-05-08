@@ -9,7 +9,7 @@ const studentSchema = new mongoose.Schema(
 
 const Student = mongoose.model("Students" , studentSchema)
 
-export default Student
+export default Students
 
 
 
